@@ -49,7 +49,7 @@ int change_dir(char **args){
                         }
 
 
-                         if( chdir(home) !=0){
+                        if( chdir(home) !=0){
                         perror(" cd failed");
                         return -1;
                         }
