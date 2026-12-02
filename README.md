@@ -138,7 +138,6 @@ exit
 
 This is a basic shell implementation and does not aim to replicate all the functionality of a fully featured Linux shell.
 
-Features such as command history, background execution, environment variable expansion, and advanced shell scripting are outside the current implementation.
 
 ## Author
 
